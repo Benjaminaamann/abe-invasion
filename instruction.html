@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>APE INVASION !!!</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-content">
+        <h1 class="logo">APE INVASION !!!</h1>
+        <nav>
+          <button class="nav-btn">Nærkontakt</button>
+          <button class="nav-btn">Indberet</button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="title-section">
+        <h2>Velkommen til Abe-invasionen</h2>
+        <p class="subtitle">Klik på knapperne nedenfor for at lære mere</p>
+      </section>
+
+      <div class="content-wrapper">
+        <!-- Venstre side: Abe kort -->
+        <div class="ape-card">
+          <h3 class="card-title">INTELLIGENT ABE</h3>
+
+          <div class="ape-image">
+            <!-- INDSÆT DIT BILLEDE HER -->
+            <img src="" alt="Abe billede" class="ape-img" />
+            <!-- Eksempel: <img src="abe.png" alt="Abe billede" class="ape-img"> -->
+          </div>
+
+          <div class="button-group">
+            <button class="ape-btn" onclick="showContent('hvem')">
+              Hvem er de?
+            </button>
+            <button class="ape-btn" onclick="showContent('hvorfor')">
+              Hvorfor overtager de?
+            </button>
+            <button class="ape-btn" onclick="showContent('hvad')">
+              Hvad kan de?
+            </button>
+          </div>
+        </div>
+
+        <!-- Højre side: Info kort -->
+        <div class="info-card">
+          <!-- Hvem er de? -->
+          <div id="hvem" class="content-section">
+            <h3>HVEM ER DE?</h3>
+
+            <h4>Oprindelse</h4>
+            <p>
+              De intelligente aber stammer fra et hemmelig laboratorium, hvor
+              forskere eksperimenterede med genetisk modificering. Resultatet?
+              Aber med menneskelignende intelligens og evnen til at kommunikere!
+            </p>
+
+            <div class="highlight-box yellow">
+              <h4>⚠️ Vigtig information</h4>
+              <p>
+                Aberne har udviklet deres eget sprog og kan forstå menneskers
+                tale perfekt.
+              </p>
+            </div>
+
+            <h4>Karakteristika</h4>
+            <ul>
+              <li>IQ på over 150</li>
+              <li>Kan bruge værktøj og teknologi</li>
+              <li>Organiseret i sociale grupper</li>
+              <li>Mestrer problemløsning på højt niveau</li>
+            </ul>
+          </div>
+
+          <!-- Hvorfor overtager de? -->
+          <div id="hvorfor" class="content-section">
+            <h3>HVORFOR OVERTAGER DE?</h3>
+
+            <h4>Motivation</h4>
+            <p>
+              Efter årtiers observation af menneskeheden har aberne konkluderet,
+              at de kan gøre det bedre. De ønsker at skabe en mere bæredygtig og
+              retfærdig verden.
+            </p>
+
+            <div class="highlight-box green">
+              <h4>✓ Deres mål</h4>
+              <p>
+                At etablere et samfund baseret på samarbejde, respekt for
+                naturen og intelligent ressourceforvaltning.
+              </p>
+            </div>
+
+            <h4>Planen</h4>
+            <ul>
+              <li>Fase 1: Infiltrere vigtige institutioner</li>
+              <li>Fase 2: Overtage kommunikationsnetværk</li>
+              <li>Fase 3: Implementere ny verdensorden</li>
+              <li>Fase 4: Fredelig sameksistens med mennesker</li>
+            </ul>
+          </div>
+
+          <!-- Hvad kan de? -->
+          <div id="hvad" class="content-section">
+            <h3>HVAD KAN DE?</h3>
+
+            <h4>Superkræfter</h4>
+            <p>
+              De intelligente aber besidder en række imponerende evner, der gør
+              dem til formidable modstandere - eller allierede!
+            </p>
+
+            <div class="highlight-box yellow">
+              <h4>🎯 Primære evner</h4>
+              <p>
+                Telepatisk kommunikation mellem aber, fotografisk hukommelse og
+                evnen til at lære nye færdigheder på rekordtid.
+              </p>
+            </div>
+
+            <h4>Færdigheder</h4>
+            <ul>
+              <li>Programmering og hacking</li>
+              <li>Strategisk planlægning</li>
+              <li>Avanceret våbenhåndtering</li>
+              <li>Kampsport og akrobatik</li>
+              <li>Diplomati og forhandling</li>
+            </ul>
+
+            <div class="highlight-box green">
+              <h4>💡 Fun fact</h4>
+              <p>
+                Den gennemsnitlige intelligente abe kan løse en Rubiks terning
+                på under 10 sekunder!
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
